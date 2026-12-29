@@ -1,0 +1,338 @@
+{
+  "license": "CC BY 4.0",
+  "credit": "Land unit data by Toolbench (https://toolbench.in)",
+  "updated": "2026-12-30",
+  "fixed": [
+    {
+      "unit": "sq_ft",
+      "name": "Square foot",
+      "sq_ft": 1,
+      "sq_m": 0.093,
+      "note": ""
+    },
+    {
+      "unit": "sq_yd",
+      "name": "Square yard (gaj)",
+      "sq_ft": 9,
+      "sq_m": 0.836,
+      "note": ""
+    },
+    {
+      "unit": "sq_m",
+      "name": "Square metre",
+      "sq_ft": 10.7639104,
+      "sq_m": 1,
+      "note": ""
+    },
+    {
+      "unit": "cent",
+      "name": "Cent / decimal",
+      "sq_ft": 435.6,
+      "sq_m": 40.469,
+      "note": "100 to an acre. Called cent in the south, decimal in the east"
+    },
+    {
+      "unit": "guntha",
+      "name": "Guntha",
+      "sq_ft": 1089,
+      "sq_m": 101.171,
+      "note": "40 to an acre"
+    },
+    {
+      "unit": "marla",
+      "name": "Marla",
+      "sq_ft": 272.25,
+      "sq_m": 25.293,
+      "note": "20 to a kanal. 225 is also quoted in some cities"
+    },
+    {
+      "unit": "kanal",
+      "name": "Kanal",
+      "sq_ft": 5445,
+      "sq_m": 505.857,
+      "note": "8 to an acre"
+    },
+    {
+      "unit": "ground",
+      "name": "Ground",
+      "sq_ft": 2400,
+      "sq_m": 222.967,
+      "note": "Tamil Nadu, mostly Chennai"
+    },
+    {
+      "unit": "ankanam",
+      "name": "Ankanam",
+      "sq_ft": 72,
+      "sq_m": 6.689,
+      "note": "72 around Nellore, but 36 around Tirupati"
+    },
+    {
+      "unit": "acre",
+      "name": "Acre",
+      "sq_ft": 43560,
+      "sq_m": 4046.856,
+      "note": ""
+    },
+    {
+      "unit": "hectare",
+      "name": "Hectare",
+      "sq_ft": 107639.104,
+      "sq_m": 10000,
+      "note": "10,000 sq m"
+    }
+  ],
+  "by_state": [
+    {
+      "state": "Assam",
+      "unit": "bigha",
+      "variant": "",
+      "sq_ft": 14400,
+      "sq_m": 1337.804,
+      "acre": 0.3306,
+      "made_of": "5 katha",
+      "same_everywhere": "yes",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Assam",
+      "unit": "katha",
+      "variant": "",
+      "sq_ft": 2880,
+      "sq_m": 267.561,
+      "acre": 0.0661,
+      "made_of": "20 lessa",
+      "same_everywhere": "mostly",
+      "note": "720 in parts of lower Assam",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    },
+    {
+      "state": "Assam",
+      "unit": "lessa",
+      "variant": "",
+      "sq_ft": 144,
+      "sq_m": 13.378,
+      "acre": 0.0033,
+      "made_of": "",
+      "same_everywhere": "yes",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Bihar",
+      "unit": "bigha",
+      "variant": "",
+      "sq_ft": 27225,
+      "sq_m": 2529.285,
+      "acre": 0.625,
+      "made_of": "20 katha",
+      "same_everywhere": "no",
+      "note": "Patna value. Bettiah, Chhapra and Hajipur use bigger ones, up to about 65,000",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    },
+    {
+      "state": "Bihar",
+      "unit": "katha",
+      "variant": "",
+      "sq_ft": 1361.25,
+      "sq_m": 126.464,
+      "acre": 0.0313,
+      "made_of": "20 dhur",
+      "same_everywhere": "no",
+      "note": "Patna value. 720 to 3,267 across the state",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    },
+    {
+      "state": "Bihar",
+      "unit": "dhur",
+      "variant": "",
+      "sq_ft": 68.0625,
+      "sq_m": 6.323,
+      "acre": 0.0016,
+      "made_of": "",
+      "same_everywhere": "no",
+      "note": "Patna value",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    },
+    {
+      "state": "Gujarat",
+      "unit": "bigha",
+      "variant": "",
+      "sq_ft": 17424,
+      "sq_m": 1618.743,
+      "acre": 0.4,
+      "made_of": "16 guntha",
+      "same_everywhere": "mostly",
+      "note": "Also written vigha",
+      "source": "https://www.squareyards.com/blog/bigha-everything-you-need-to-know-about-indias-land-measurement-unit"
+    },
+    {
+      "state": "Himachal Pradesh",
+      "unit": "bigha",
+      "variant": "",
+      "sq_ft": 8712,
+      "sq_m": 809.371,
+      "acre": 0.2,
+      "made_of": "",
+      "same_everywhere": "yes",
+      "note": "5 to an acre",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Jharkhand",
+      "unit": "bigha",
+      "variant": "",
+      "sq_ft": 14400,
+      "sq_m": 1337.804,
+      "acre": 0.3306,
+      "made_of": "20 katha",
+      "same_everywhere": "no",
+      "note": "Ranchi value. Many places follow the Bihar size instead",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    },
+    {
+      "state": "Jharkhand",
+      "unit": "katha",
+      "variant": "",
+      "sq_ft": 720,
+      "sq_m": 66.89,
+      "acre": 0.0165,
+      "made_of": "",
+      "same_everywhere": "no",
+      "note": "Ranchi value",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    },
+    {
+      "state": "Madhya Pradesh",
+      "unit": "bigha",
+      "variant": "",
+      "sq_ft": 12000,
+      "sq_m": 1114.836,
+      "acre": 0.2755,
+      "made_of": "20 katha",
+      "same_everywhere": "mostly",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Madhya Pradesh",
+      "unit": "katha",
+      "variant": "",
+      "sq_ft": 600,
+      "sq_m": 55.742,
+      "acre": 0.0138,
+      "made_of": "",
+      "same_everywhere": "mostly",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Rajasthan",
+      "unit": "bigha",
+      "variant": "pakka",
+      "sq_ft": 27225,
+      "sq_m": 2529.285,
+      "acre": 0.625,
+      "made_of": "20 biswa",
+      "same_everywhere": "mostly",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Rajasthan",
+      "unit": "bigha",
+      "variant": "kaccha",
+      "sq_ft": 17424,
+      "sq_m": 1618.743,
+      "acre": 0.4,
+      "made_of": "",
+      "same_everywhere": "mostly",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Uttar Pradesh",
+      "unit": "bigha",
+      "variant": "pakka",
+      "sq_ft": 27225,
+      "sq_m": 2529.285,
+      "acre": 0.625,
+      "made_of": "20 biswa",
+      "same_everywhere": "no",
+      "note": "Purvanchal. Often rounded to 27,000",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Uttar Pradesh",
+      "unit": "bigha",
+      "variant": "western UP",
+      "sq_ft": 6806.25,
+      "sq_m": 632.321,
+      "acre": 0.1563,
+      "made_of": "5 biswa",
+      "same_everywhere": "no",
+      "note": "9,075 is also used in places",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Uttar Pradesh",
+      "unit": "biswa",
+      "variant": "",
+      "sq_ft": 1361.25,
+      "sq_m": 126.464,
+      "acre": 0.0313,
+      "made_of": "",
+      "same_everywhere": "mostly",
+      "note": "Often rounded to 1,350",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Uttarakhand",
+      "unit": "bigha",
+      "variant": "hills",
+      "sq_ft": 6806.25,
+      "sq_m": 632.321,
+      "acre": 0.1563,
+      "made_of": "",
+      "same_everywhere": "no",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "Uttarakhand",
+      "unit": "bigha",
+      "variant": "plains",
+      "sq_ft": 17424,
+      "sq_m": 1618.743,
+      "acre": 0.4,
+      "made_of": "",
+      "same_everywhere": "no",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Bigha"
+    },
+    {
+      "state": "West Bengal",
+      "unit": "bigha",
+      "variant": "",
+      "sq_ft": 14400,
+      "sq_m": 1337.804,
+      "acre": 0.3306,
+      "made_of": "20 katha",
+      "same_everywhere": "yes",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    },
+    {
+      "state": "West Bengal",
+      "unit": "katha",
+      "variant": "",
+      "sq_ft": 720,
+      "sq_m": 66.89,
+      "acre": 0.0165,
+      "made_of": "16 chhatak",
+      "same_everywhere": "yes",
+      "note": "",
+      "source": "https://en.wikipedia.org/wiki/Katha_(unit)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "india-land-units",
+  "version": "1.0.0",
+  "description": "Sizes of bigha, katha, biswa and other Indian land units by state",
+  "type": "module",
+  "main": "land-units.json",
+  "scripts": { "test": "node --test" },
+  "homepage": "https://toolbench.in/tools/land-area-converter",
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,12 @@
+﻿unit,name,sq_ft,sq_m,note
+sq_ft,Square foot,1,0.093,
+sq_yd,Square yard (gaj),9,0.836,
+sq_m,Square metre,10.7639104,1,
+cent,Cent / decimal,435.6,40.469,"100 to an acre. Called cent in the south, decimal in the east"
+guntha,Guntha,1089,101.171,40 to an acre
+marla,Marla,272.25,25.293,20 to a kanal. 225 is also quoted in some cities
+kanal,Kanal,5445,505.857,8 to an acre
+ground,Ground,2400,222.967,"Tamil Nadu, mostly Chennai"
+ankanam,Ankanam,72,6.689,"72 around Nellore, but 36 around Tirupati"
+acre,Acre,43560,4046.856,
+hectare,Hectare,107639.104,10000,"10,000 sq m"

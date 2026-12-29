@@ -1,0 +1,22 @@
+﻿state,unit,variant,sq_ft,sq_m,acre,made_of,same_everywhere,note,source
+Assam,bigha,,14400,1337.804,0.3306,5 katha,yes,,https://en.wikipedia.org/wiki/Bigha
+Assam,katha,,2880,267.561,0.0661,20 lessa,mostly,720 in parts of lower Assam,https://en.wikipedia.org/wiki/Katha_(unit)
+Assam,lessa,,144,13.378,0.0033,,yes,,https://en.wikipedia.org/wiki/Bigha
+Bihar,bigha,,27225,2529.285,0.625,20 katha,no,"Patna value. Bettiah, Chhapra and Hajipur use bigger ones, up to about 65,000",https://en.wikipedia.org/wiki/Katha_(unit)
+Bihar,katha,,1361.25,126.464,0.0313,20 dhur,no,"Patna value. 720 to 3,267 across the state",https://en.wikipedia.org/wiki/Katha_(unit)
+Bihar,dhur,,68.0625,6.323,0.0016,,no,Patna value,https://en.wikipedia.org/wiki/Katha_(unit)
+Gujarat,bigha,,17424,1618.743,0.4,16 guntha,mostly,Also written vigha,https://www.squareyards.com/blog/bigha-everything-you-need-to-know-about-indias-land-measurement-unit
+Himachal Pradesh,bigha,,8712,809.371,0.2,,yes,5 to an acre,https://en.wikipedia.org/wiki/Bigha
+Jharkhand,bigha,,14400,1337.804,0.3306,20 katha,no,Ranchi value. Many places follow the Bihar size instead,https://en.wikipedia.org/wiki/Katha_(unit)
+Jharkhand,katha,,720,66.89,0.0165,,no,Ranchi value,https://en.wikipedia.org/wiki/Katha_(unit)
+Madhya Pradesh,bigha,,12000,1114.836,0.2755,20 katha,mostly,,https://en.wikipedia.org/wiki/Bigha
+Madhya Pradesh,katha,,600,55.742,0.0138,,mostly,,https://en.wikipedia.org/wiki/Bigha
+Rajasthan,bigha,pakka,27225,2529.285,0.625,20 biswa,mostly,,https://en.wikipedia.org/wiki/Bigha
+Rajasthan,bigha,kaccha,17424,1618.743,0.4,,mostly,,https://en.wikipedia.org/wiki/Bigha
+Uttar Pradesh,bigha,pakka,27225,2529.285,0.625,20 biswa,no,"Purvanchal. Often rounded to 27,000",https://en.wikipedia.org/wiki/Bigha
+Uttar Pradesh,bigha,western UP,6806.25,632.321,0.1563,5 biswa,no,"9,075 is also used in places",https://en.wikipedia.org/wiki/Bigha
+Uttar Pradesh,biswa,,1361.25,126.464,0.0313,,mostly,"Often rounded to 1,350",https://en.wikipedia.org/wiki/Bigha
+Uttarakhand,bigha,hills,6806.25,632.321,0.1563,,no,,https://en.wikipedia.org/wiki/Bigha
+Uttarakhand,bigha,plains,17424,1618.743,0.4,,no,,https://en.wikipedia.org/wiki/Bigha
+West Bengal,bigha,,14400,1337.804,0.3306,20 katha,yes,,https://en.wikipedia.org/wiki/Katha_(unit)
+West Bengal,katha,,720,66.89,0.0165,16 chhatak,yes,,https://en.wikipedia.org/wiki/Katha_(unit)
